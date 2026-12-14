@@ -1,0 +1,17 @@
+Regresiones Lineales
+Las regresiones lineales son modelos predictivos utilizados para predecir el valor de una variable dependiente (y)
+a partir de una o variables independientes (x). Para medir la eficacia del modelo se recurre al empleo de dos
+métricas:
+- El error cuadrático medio de la raíz: que es la suma de todas las diferencias entre el resultado conocido de las
+variables y el resultado predicho por el modelo.
+- El coeficiente de determinación: el cuál establece una relación entre los valores de resultado conocidos y los
+predichos por el modelo. Mientras más cercano al valor 1 sea este coeficiente, mejor será el desempeño del
+modelo.
+La fórmula de la regresión lineal podría expresarse de la siguiente manera:
+
+y = b0 + b1 * x + e
+
+Con y como el valor a predecir, x como el predictor, b0 y b1 como pesos asociados al predictor y e como el
+término de error tambíen conocido como valor residual, que en general tienen una media aproximada de 0.
+Una relación significativa entre predictores y la variable de resultado se mide de acuerdo a que tan distintos sean
+los coeficientes beta de cero.
